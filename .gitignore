@@ -1,22 +1,29 @@
-# Python Virtual Environment
+# Python virtual environment
 .venv/
 venv/
 env/
 ENV/
 
-# Byte-compiled / cache files
+# Byte-compiled and cache files
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 pages/__pycache__/
+.pytest_cache/
 
-# Streamlit secrets (local API keys, etc.)
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
 .streamlit/secrets.toml
 
-# Temporary and log files
+# Local client data and generated files
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-*
 *.log
-.pytest_cache/
 
 # OS metadata
 Thumbs.db
