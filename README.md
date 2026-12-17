@@ -68,7 +68,7 @@ Dashboard_1-Invoice_App/
 ├── database.py                        # SQLite database engine, CRM tables & seed data
 ├── ml_model.py                        # Scikit-learn Random Forest model & explainability
 ├── reminder_engine.py                 # Tone message generators, UPI & deep-linking URLs
-├── invoicing.db                       # Local SQLite database
+├── invoicing.db                       # Local data file created at runtime; not tracked
 ├── late_payer_model.joblib            # Serialized trained machine learning model
 ├── requirements.txt                   # Python dependencies
 ├── run.bat                            # Windows 1-click double-click launcher
@@ -87,3 +87,8 @@ Open your terminal in `Dashboard_1-Invoice_App` and run:
 ```
 
 Or simply double-click **`run.bat`** in Windows Explorer!
+
+
+## Data safety
+
+Invoice and customer records are private local business data. Keep the SQLite database, exports, API credentials, and any real customer records out of GitHub. The repository ignore rules exclude database files, `.env` files, and Streamlit secrets. Use fictional records in demonstrations and verify that outbound reminders are reviewed by a person before sending.
